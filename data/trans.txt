@@ -1,0 +1,7 @@
+id,amount,status
+1,1000,legit
+2,2500,fraud
+3,500,legit
+4,3000,fraud
+5,1200,legit
+
